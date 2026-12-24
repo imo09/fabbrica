@@ -1,2 +1,25 @@
 # fabbrica
-app creation
+
+Il sistema con cui nascono le app **nautargo**: linee guida, guscio di partenza, ricette, campionario.
+
+Versione 0.3 - 24/12/2026.
+
+## Cosa c'è
+
+| Pezzo | File o cartella | Stato |
+|---|---|---|
+| Linee guida e Metodo | `linee-guida.md` | versione 0.3 |
+| Guscio di partenza | `guscio/` | da fare |
+| Ricette | `ricette/` | da fare |
+| Campionario | `campionario/` | da fare |
+
+## Come si usa
+
+1. Un'app nuova parte dal guscio e segue le Regole di `linee-guida.md`.
+2. Le Buone prassi valgono come scelta predefinita; le deroghe si scrivono nell'handoff dell'app.
+3. Il Repertorio, dentro le linee guida, raccoglie le scelte già viste nelle app, da cui prendere spunto.
+4. Ogni app dichiara la versione di fabbrica con cui è stata costruita.
+
+## Versioni
+
+Un solo numero vale per tutto il sistema. Il registro è in fondo a `linee-guida.md`.
