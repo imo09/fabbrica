@@ -2,15 +2,15 @@
 
 Il sistema con cui nascono le app **nautargo**: linee guida, guscio di partenza, ricette, campionario.
 
-Versione 0.4 - 24/12/2026.
+Versione 0.5 - 24/12/2026.
 
 ## Cosa c'è
 
 | Pezzo | File o cartella | Stato |
 |---|---|---|
-| Linee guida e Metodo | `linee-guida.md` | versione 0.4 |
-| Guscio di partenza | `guscio/` | da fare |
-| Ricette | `ricette/` | da fare |
+| Linee guida e Metodo | `linee-guida.md` | versione 0.5 |
+| Guscio di partenza | `guscio/` | versione 0.1.0 |
+| Ricette | `ricette/` | 9 schede |
 | Pagina di consultazione e campionario | `index.html` (costruita da `build.py`) | prima versione |
 
 ## Come si usa
@@ -32,3 +32,7 @@ Un solo numero vale per tutto il sistema. Il registro è in fondo a `linee-guida
 2. Fonte dei campioni: `src/campioni.html`. Ogni campione dichiara le sigle a cui appartiene.
 3. Fonte delle palette: `dati/palette.json`.
 4. Costruzione: `python3 build.py`, senza dipendenze.
+
+## Il guscio
+
+`guscio/` è un'app vuota con la dotazione comune: schermata di avvio, barra con ingranaggio, Impostazioni, icone "i" e Guida, temi chiaro e scuro, avviso di versione nuova, salvataggio con esito dichiarato. Per far nascere un'app nuova si copia la cartella e si seguono i passi di `guscio/LEGGIMI.md`. Le prove si eseguono con `node prove/tutte.mjs`.

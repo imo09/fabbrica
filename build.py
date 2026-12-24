@@ -125,8 +125,18 @@ def palette():
     return out + '</div><p class="meta">Colori letti dal codice delle app. I numeri sono rapporti di contrasto su carta; in evidenza quelli sotto 4,50.</p></template>'
 
 
+def marchi():
+    dati = json.loads((QUI / 'dati' / 'marchi.json').read_text(encoding='utf-8'))
+    cella = lambda m: (f'<figure style="background:{m["fondo"]}"><img src="dati/marchi/{m["file"]}" alt="marchio {html.escape(m["app"])}" loading="lazy">'
+                       f'<figcaption>{html.escape(m["app"])}</figcaption></figure>')
+    studio = ''.join(cella(m) for m in dati if m['app'] == 'nautargo')
+    app = ''.join(cella(m) for m in dati if m['app'] != 'nautargo')
+    return (f'<template data-per="n38"><div class="mar">{studio}</div><p class="meta">Il veliero su fondo chiaro e su fondo scuro, come nella landing.</p></template>'
+            f'<template data-per="B20 S8"><div class="mar">{app}</div><p class="meta">Marchi presi dal codice delle app, fermi sullo stato finale.</p></template>')
+
+
 pagina = (QUI / 'src' / 'pagina.html').read_text(encoding='utf-8')
-campioni = (QUI / 'src' / 'campioni.html').read_text(encoding='utf-8') + palette()
+campioni = (QUI / 'src' / 'campioni.html').read_text(encoding='utf-8') + palette() + marchi()
 pagina = pagina.replace('{{CONTENUTO}}', sezioni()).replace('{{VERSIONE}}', VERSIONE).replace('{{CAMPIONI}}', campioni)
 assert '{{' not in pagina
 (QUI / 'index.html').write_text(pagina, encoding='utf-8')

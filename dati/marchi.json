@@ -1,0 +1,104 @@
+[
+ {
+  "app": "nautargo",
+  "file": "nautargo-chiaro.svg",
+  "fondo": "#FBF7F1",
+  "fonte": "nautargo-landing/index.html riga 29"
+ },
+ {
+  "app": "nautargo",
+  "file": "nautargo-scuro.svg",
+  "fondo": "#12161B",
+  "fonte": "nautargo-landing/index.html riga 490"
+ },
+ {
+  "app": "sestante",
+  "file": "sestante.svg",
+  "fondo": "#0E1D2A",
+  "fonte": "sestante/favicon.svg"
+ },
+ {
+  "app": "folio",
+  "file": "folio.svg",
+  "fondo": "#F2EBDC",
+  "fonte": "folio/icona.svg"
+ },
+ {
+  "app": "meridian",
+  "file": "meridian.svg",
+  "fondo": "#F7F5F0",
+  "fonte": "meridian/img/logo.svg"
+ },
+ {
+  "app": "plico",
+  "file": "plico.svg",
+  "fondo": "#F9FBFA",
+  "fonte": "plico/icone/plico.svg"
+ },
+ {
+  "app": "nodo",
+  "file": "nodo.svg",
+  "fondo": "#E6E9DC",
+  "fonte": "test/app/marchio/nodo-segno-su-chiaro.svg"
+ },
+ {
+  "app": "zeno",
+  "file": "zeno.svg",
+  "fondo": "#F3F5F4",
+  "fonte": "zeno/img/favicon.svg"
+ },
+ {
+  "app": "sestante",
+  "file": "sestante-scena.svg",
+  "fondo": "#040A11",
+  "fonte": "sestante/sestante-1.9.0.js riga 492"
+ },
+ {
+  "app": "nembo",
+  "file": "nembo.svg",
+  "fondo": "#F3F6FA",
+  "fonte": "nembo/index.html riga 770"
+ },
+ {
+  "app": "hora",
+  "file": "hora.svg",
+  "fondo": "#EEF1EF",
+  "fonte": "hora/sorgenti/src/parts/01-base.jsx riga 364"
+ },
+ {
+  "app": "teca",
+  "file": "teca.svg",
+  "fondo": "#EDEFEC",
+  "fonte": "teca/index.html riga 1013"
+ },
+ {
+  "app": "sero",
+  "file": "sero.svg",
+  "fondo": "#ECE1D1",
+  "fonte": "sero/sero-0.14.1.js riga 38"
+ },
+ {
+  "app": "lare",
+  "file": "lare.svg",
+  "fondo": "#EDF0EE",
+  "fonte": "lare/lare-1.1.js riga 223"
+ },
+ {
+  "app": "scorta",
+  "file": "scorta.svg",
+  "fondo": "#EEF2F1",
+  "fonte": "kit/index.html riga 1086"
+ },
+ {
+  "app": "iris",
+  "file": "iris.svg",
+  "fondo": "#F3F5F4",
+  "fonte": "iris/js/app.js riga 7"
+ },
+ {
+  "app": "board",
+  "file": "board.svg",
+  "fondo": "#F4ECE0",
+  "fonte": "Board/index.html riga 213"
+ }
+]

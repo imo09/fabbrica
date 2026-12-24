@@ -1,6 +1,6 @@
 # fabbrica - linee guida nautargo
 
-Versione 0.4 - 24/12/2026. fabbrica è il sistema con cui nascono le app nautargo. Questo documento ne è la base: logica di funzionamento, principi, regole, buone prassi, repertorio delle scelte osservate nelle app, metodo di lavoro, mappa del sistema.
+Versione 0.5 - 24/12/2026. fabbrica è il sistema con cui nascono le app nautargo. Questo documento ne è la base: logica di funzionamento, principi, regole, buone prassi, repertorio delle scelte osservate nelle app, metodo di lavoro, mappa del sistema.
 
 Fonte: repo `fabbrica`, file `linee-guida.md`. Nel progetto di lavoro ne esiste una copia con lo stesso numero di versione.
 
@@ -350,10 +350,10 @@ Raccolti da handoff, messaggi dei commit e commenti nel codice. Ogni ricetta rip
 
 | Pezzo | Dove sta | A cosa serve | Stato |
 |---|---|---|---|
-| Linee guida e Metodo | repo fabbrica, copia nel progetto | regole e perché | versione 0.4 |
-| Guscio | repo fabbrica | la bozza nasce conforme | da fare |
-| Ricette | repo fabbrica | codice collaudato, con gli errori già incontrati | da fare |
-| Campionario | repo fabbrica, su fabbrica.nautargo.com | consultare regole e scelte, con i campioni a vista | prima versione: campioni dimostrativi, da sostituire con le ricette |
+| Linee guida e Metodo | repo fabbrica, copia nel progetto | regole e perché | versione 0.5 |
+| Guscio | repo fabbrica, cartella `guscio/` | la bozza nasce conforme | versione 0.1.0: costruito, provato e rivisto; manca la prova su telefono |
+| Ricette | repo fabbrica, cartella `ricette/` | schede del codice collaudato, con gli errori già incontrati | 9 schede, per le 11 Regole |
+| Campionario | repo fabbrica, su fabbrica.nautargo.com | consultare regole e scelte, con i campioni a vista | prima versione: campioni dimostrativi e marchi delle app; da collegare al guscio |
 | Figure del Metodo | dentro il guscio | revisori pronti in ogni app nuova | da fare |
 | Skill | account | procedura che rimanda alla repo | da fare |
 | Rimando nell'app | file di istruzioni di ogni repo | dichiara la versione di fabbrica seguita | da fare |
@@ -363,7 +363,7 @@ Raccolti da handoff, messaggi dei commit e commenti nel codice. Ogni ricetta rip
 24. **Discesa (uso)**: app nuova, skill, copia del guscio, nota "costruita con fabbrica x.y". Il guscio si copia alla nascita, senza legame vivo: un aggiornamento di fabbrica non tocca le app esistenti.
 25. **Risalita (apprendimento)**: versione di un'app, handoff con Scelte orizzontali, Repertorio, decisione, nuova versione di fabbrica.
 26. **Un solo numero di versione**: vale per tutto il sistema, non uno per documento, guscio e campionario.
-27. **Ricette** [deciso]: piccoli pezzi di codice che girano davvero, estratti dalle app, solo per ciò che è Regola, Buona prassi o candidata. Ogni ricetta dichiara app e versione di origine e gli errori già incontrati. Sono esempi, non vincoli (vedi punto 7). Il guscio è l'insieme delle ricette delle Regole.
+27. **Ricette** [deciso]: piccoli pezzi di codice che girano davvero, estratti dalle app, solo per ciò che è Regola, Buona prassi o candidata. Ogni ricetta dichiara app e versione di origine e gli errori già incontrati. Sono esempi, non vincoli (vedi punto 7). Il guscio è l'insieme delle ricette delle Regole: il codice vive una sola volta, dentro il guscio, e ogni ricetta è una scheda che lo descrive (cosa fa, da quale app viene, dove sta, come si usa, quali errori evita).
 28. **Campionario** [deciso]: pagina html che mostra grafica e comportamenti visibili (palette con contrasto misurato, caratteri, icone, marchi e splash, componenti), in chiaro e scuro, con sigla e app di origine per ogni campione. È costruito con le stesse ricette e con i colori presi dal codice, non ridisegnato a mano.
 29. **Visibilità** [deciso]: repo pubblica. Cautele: nella repo niente strategia (candidate premium, scelte economiche) né dati personali, che restano nel progetto; campionario escluso dai motori di ricerca; nessun link dalla landing per ora.
 37. **Prime ricette, in ordine** [proposto]: splash con le tre scelte e i freni (R1; da teca e plico, S1), preferenze applicate prima del primo disegno (S2), versione da un'unica fonte (R11; da plico), "i" e Guida da una sola fonte di testo (R4, R5; da nembo, S10), verifica dei contrasti (R6; da meridian e nodo), avviso di versione nuova (R9; da plico), esito del salvataggio (R10; da folio e plico), avviso in basso unico (S32), tasto Indietro a livelli (S33), unione dei dati (S49), CSV per Excel italiano (S55), regole di testo (S72).
@@ -393,6 +393,7 @@ Raccolti da handoff, messaggi dei commit e commenti nel codice. Ogni ricetta rip
 | 0.2 | 24/12/2026 | nome fabbrica; scheletro del Metodo (sequenza, tre taglie, cinque figure); mappa del sistema, fonte nella repo, ricette, campionario, visibilità |
 | 0.3 | 24/12/2026 | censimento di 15 app; Regole precisate (R1 con tre scelte, R3, R4, R6, R7, R8) e tre nuove (R9, R10, R11); esiti del censimento sulle Buone prassi; palette libera; Repertorio con 82 schede e 16 errori; marchio e firma; chiusi O1-O7 |
 | 0.4 | 24/12/2026 | pulsante principale predefinito (B15, chiuso O8); 14 schede di concetti di prodotto (S83-S96), per un totale di 96 |
+| 0.5 | 24/12/2026 | guscio 0.1.0 con le 11 Regole e le sue prove; 9 schede ricetta; pagina di consultazione con campioni e marchi; verifica delle segnalazioni sui dati |
 
 ## Fonti
 
