@@ -1,6 +1,6 @@
 # fabbrica - linee guida nautargo
 
-Versione 0.3 - 24/12/2026. fabbrica è il sistema con cui nascono le app nautargo. Questo documento ne è la base: logica di funzionamento, principi, regole, buone prassi, repertorio delle scelte osservate nelle app, metodo di lavoro, mappa del sistema.
+Versione 0.4 - 24/12/2026. fabbrica è il sistema con cui nascono le app nautargo. Questo documento ne è la base: logica di funzionamento, principi, regole, buone prassi, repertorio delle scelte osservate nelle app, metodo di lavoro, mappa del sistema.
 
 Fonte: repo `fabbrica`, file `linee-guida.md`. Nel progetto di lavoro ne esiste una copia con lo stesso numero di versione.
 
@@ -97,7 +97,7 @@ Livello [proposto] per tutte. Fra parentesi quadre l'esito del censimento sulle 
 
 ### Aspetto
 
-- **B15 - Un solo colore che si tocca** (P4): un accento per azioni ed evidenza, il resto neutro; verde e rosso solo per positivo e negativo. [parziale: due schemi, vedi O8]
+- **B15 - Un solo colore che si tocca** (P4): un accento per azioni ed evidenza, il resto neutro; verde e rosso solo per positivo e negativo. Pulsante principale pieno del colore d'accento, scelta predefinita [deciso]. [parziale: nelle app esistono due schemi, vedi S42]
 - **B16 - Tema automatico** (P4): oltre a chiaro e scuro, la scelta che segue il sistema; stessi ruoli di colore nei due temi. [confermata]
 - **B17 - Caratteri** (P12): Space Grotesk per l'interfaccia, Space Mono per le cifre, Poppins 600 per il nome dell'app, incorporati nell'app. [confermata: 10 app su 15]
 - **B18 - Icone a tratto** (P1): calme e riconoscibili, in numero finito. [non rilevata]
@@ -272,6 +272,27 @@ Schede raccolte dal censimento del 24/12/2026 su 15 app. Il dettaglio per app, c
 | S81 | Dati e ambienti di prova ripetibili: più telefoni finti in una pagina, progetti di collaudo generati | dettaglio | meridian, romana | candidata |
 | S82 | Revisione indipendente dopo le versioni grandi | concetto | folio, meridian | candidata |
 
+### Concetti di prodotto
+
+Schede riprese dai documenti delle singole app.
+
+| Sigla | Scelta | Tipo | Vista in | Stato |
+|---|---|---|---|---|
+| S83 | Una sola fonte dei dati e il resto calcolato: nessun numero salvato può scollarsi dai fatti, eliminare è sempre sicuro | concetto | sestante | osservata |
+| S84 | Quello che si ripete gira da solo, recuperando anche ciò che è caduto ad app chiusa | concetto | sestante | osservata |
+| S85 | Niente da catalogare dopo: la categoria è già la scelta fatta nel gesto | concetto | sestante | osservata |
+| S86 | Contenuti generici separati dai dati personali: nei testi un segnaposto, l'app ci mette il dato di chi la usa | concetto | scorta | osservata |
+| S87 | Le assenze sono scelte di progetto e si dichiarano: cosa l'app non fa, di proposito | concetto | sestante, romana, lare | candidata |
+| S88 | Dire cosa succede, non cosa fare: nessun consiglio, nessuna diagnosi | concetto | sestante, scorta | ricorrente |
+| S89 | Niente punteggi: "pronto" oppure l'elenco di cosa manca | concetto | scorta | osservata |
+| S90 | Una metafora che regge nome, marchio e lessico | concetto | sestante | osservata |
+| S91 | Occhio che oscura le cifre, per mostrare lo schermo ad altri | dettaglio | sestante, Lente | ricorrente |
+| S92 | Legami leggeri fra app: si parlano con file (.ics, CSV) o con un dato esposto, senza fondersi | concetto | sestante, hora, zeno, scorta | candidata |
+| S93 | Storie d'uso come collaudo: una frase con situazione, numero di tocchi e tempo | concetto | scorta | osservata |
+| S94 | Stime e dati ricostruiti dichiarati come tali; dove il dato manca, un trattino | concetto | sestante, nembo, Lente | candidata |
+| S95 | Fonti e data di revisione a vista sui contenuti | concetto | nembo, scorta, lare | ricorrente |
+| S96 | Palette d'origine: Inchiostro #0E1D2A, Nebbia #E9EDEC, Ottone #E8A867, Sabbia #E4DCC9, Acciaio #71879A, Verderame #2F9184 (positivo), Ruggine #B4544A (negativo) | dettaglio | sestante, teca, plico, scorta, iris, zeno | candidata |
+
 33. **Nota su S69**: è il precedente diretto del guscio di fabbrica, e mostra anche il suo rischio. Un nucleo copiato in ogni repo e riallineato a mano diverge: per questo il guscio si copia alla nascita e non pretende di restare uguale (vedi punto 24).
 34. **Nota su S41**: non è un vincolo (vedi L1). Serve a chi sceglie l'ottone: #C99A4E e #B8863F su chiaro reggono come campitura e segno, non come testo.
 
@@ -329,7 +350,7 @@ Raccolti da handoff, messaggi dei commit e commenti nel codice. Ogni ricetta rip
 
 | Pezzo | Dove sta | A cosa serve | Stato |
 |---|---|---|---|
-| Linee guida e Metodo | repo fabbrica, copia nel progetto | regole e perché | versione 0.3 |
+| Linee guida e Metodo | repo fabbrica, copia nel progetto | regole e perché | versione 0.4 |
 | Guscio | repo fabbrica | la bozza nasce conforme | da fare |
 | Ricette | repo fabbrica | codice collaudato, con gli errori già incontrati | da fare |
 | Campionario | repo fabbrica, su fabbrica.nautargo.com | vedere le scelte | da fare |
@@ -360,7 +381,7 @@ Raccolti da handoff, messaggi dei commit e commenti nel codice. Ogni ricetta rip
 - **O5**: chiuso come vincolo; resta la scheda S41.
 - **O6**: chiuso dal censimento: dentro le app tutti i nomi sono minuscoli (B19).
 - **O7**: chiuso, vedi sezione I.
-- **O8 - Pulsante principale**: nelle app esistono due schemi (S42): pulsante scuro con l'accento solo come segno, oppure pulsante pieno del colore d'accento. Da decidere se uno dei due è predefinito o se resta libero.
+- **O8**: chiuso, vedi B15.
 - **O9 - Accorgimenti di R8**: l'elenco dentro R8 è proposto, da confermare.
 - **O10 - Livello delle Buone prassi**: tutte [proposto]; da confermare una per una, anche alla luce degli esiti "parziale".
 
@@ -371,7 +392,8 @@ Raccolti da handoff, messaggi dei commit e commenti nel codice. Ogni ricetta rip
 | 0.1 | 24/12/2026 | struttura a cinque strati, 15 Principi, 8 Regole, 33 Buone prassi proposte, 7 voci di Ambito libero, Repertorio vuoto |
 | 0.2 | 24/12/2026 | nome fabbrica; scheletro del Metodo (sequenza, tre taglie, cinque figure); mappa del sistema, fonte nella repo, ricette, campionario, visibilità |
 | 0.3 | 24/12/2026 | censimento di 15 app; Regole precisate (R1 con tre scelte, R3, R4, R6, R7, R8) e tre nuove (R9, R10, R11); esiti del censimento sulle Buone prassi; palette libera; Repertorio con 82 schede e 16 errori; marchio e firma; chiusi O1-O7 |
+| 0.4 | 24/12/2026 | pulsante principale predefinito (B15, chiuso O8); 14 schede di concetti di prodotto (S83-S96), per un totale di 96 |
 
 ## Fonti
 
-Censimento delle repo github.com/imo09 al 24/12/2026 (documento `fabbrica-censimento.md` nel progetto); `nautargo-identita.md` (14/11/2026) per Principi e Buone prassi; decisioni del 24/12/2026.
+Censimento delle repo github.com/imo09 al 24/12/2026 (documento `fabbrica-censimento.md` nel progetto); sintesi dei documenti delle singole app del 14/11/2026, ora assorbita qui; decisioni del 24/12/2026.

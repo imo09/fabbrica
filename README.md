@@ -2,13 +2,13 @@
 
 Il sistema con cui nascono le app **nautargo**: linee guida, guscio di partenza, ricette, campionario.
 
-Versione 0.3 - 24/12/2026.
+Versione 0.4 - 24/12/2026.
 
 ## Cosa c'è
 
 | Pezzo | File o cartella | Stato |
 |---|---|---|
-| Linee guida e Metodo | `linee-guida.md` | versione 0.3 |
+| Linee guida e Metodo | `linee-guida.md` | versione 0.4 |
 | Guscio di partenza | `guscio/` | da fare |
 | Ricette | `ricette/` | da fare |
 | Campionario | `campionario/` | da fare |
