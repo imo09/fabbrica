@@ -11,7 +11,7 @@ Versione 0.4 - 24/12/2026.
 | Linee guida e Metodo | `linee-guida.md` | versione 0.4 |
 | Guscio di partenza | `guscio/` | da fare |
 | Ricette | `ricette/` | da fare |
-| Campionario | `campionario/` | da fare |
+| Pagina di consultazione e campionario | `index.html` (costruita da `build.py`) | prima versione |
 
 ## Come si usa
 
@@ -23,3 +23,12 @@ Versione 0.4 - 24/12/2026.
 ## Versioni
 
 Un solo numero vale per tutto il sistema. Il registro è in fondo a `linee-guida.md`.
+
+## La pagina
+
+`index.html` mostra linee guida, Repertorio e campioni in sezioni chiudibili, con ricerca e filtri. Non si modifica a mano: si costruisce dalle fonti.
+
+1. Fonte dei testi: `linee-guida.md`.
+2. Fonte dei campioni: `src/campioni.html`. Ogni campione dichiara le sigle a cui appartiene.
+3. Fonte delle palette: `dati/palette.json`.
+4. Costruzione: `python3 build.py`, senza dipendenze.

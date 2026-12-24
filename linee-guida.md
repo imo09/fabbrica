@@ -353,7 +353,7 @@ Raccolti da handoff, messaggi dei commit e commenti nel codice. Ogni ricetta rip
 | Linee guida e Metodo | repo fabbrica, copia nel progetto | regole e perché | versione 0.4 |
 | Guscio | repo fabbrica | la bozza nasce conforme | da fare |
 | Ricette | repo fabbrica | codice collaudato, con gli errori già incontrati | da fare |
-| Campionario | repo fabbrica, su fabbrica.nautargo.com | vedere le scelte | da fare |
+| Campionario | repo fabbrica, su fabbrica.nautargo.com | consultare regole e scelte, con i campioni a vista | prima versione: campioni dimostrativi, da sostituire con le ricette |
 | Figure del Metodo | dentro il guscio | revisori pronti in ogni app nuova | da fare |
 | Skill | account | procedura che rimanda alla repo | da fare |
 | Rimando nell'app | file di istruzioni di ogni repo | dichiara la versione di fabbrica seguita | da fare |

@@ -1,0 +1,89 @@
+<template data-per="R1 S1 S3 S4 B1">
+  <div class="fila" style="margin-bottom:10px"><button class="bt p" data-az="splash" data-modo="tempo">A tempo</button><button class="bt s" data-az="splash" data-modo="tocco">A tocco</button></div>
+  <div class="tel">
+    <div class="bar"><span>app</span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></div>
+    <div class="cont">Contenuto dell'app.</div>
+    <div class="spl"><div><svg viewBox="0 0 54 54"><circle cx="27" cy="27" r="21"/></svg><div class="nm">app</div><div class="tocca"></div></div><div class="sotto">versione 1.0 - <b>nautargo</b></div></div>
+  </div>
+</template>
+
+<template data-per="R2 R11">
+  <p class="meta" style="margin:0">In fondo alle Impostazioni: <span style="font-family:var(--mono)">app 1.0</span> - <b style="color:var(--testo)">nautargo</b>. Lo stesso numero compare nello splash.</p>
+</template>
+
+<template data-per="R3">
+  <div class="vs">
+    <figure><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>ingranaggio: predefinito</figure>
+    <figure><svg viewBox="0 0 24 24"><path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/></svg>cursori: solo con motivo</figure>
+  </div>
+</template>
+
+<template data-per="R4 S9">
+  <div class="fila"><span>Margine del mese</span><button class="ib" data-az="nuv" aria-expanded="false" aria-label="Informazioni">i</button></div>
+  <div class="nuv" hidden><b>Margine del mese</b>Quanto resta dopo le spese già previste. Se scende sotto zero, il mese non regge.<br><a href="#R5">Approfondisci</a></div>
+</template>
+
+<template data-per="R7 S7">
+  <div class="fila" style="gap:18px"><span><b>nautargo</b> <span class="meta">predefinita</span></span><span class="meta">by <b style="color:var(--testo)">nautargo</b></span><span class="meta">un'app <b style="color:var(--testo)">nautargo</b></span></div>
+</template>
+
+<template data-per="R8 S19">
+  <ul class="lst"><li><span>Spesa</span><span>42,10</span></li><li><span>Treno</span><span>18,00</span></li><li><span>Farmacia</span><span>9,50</span></li><li hidden><span>Libreria</span><span>16,00</span></li><li hidden><span>Bar</span><span>3,20</span></li><li hidden><span>Parcheggio</span><span>2,00</span></li></ul>
+  <button class="altri" data-az="altri">Altri 3</button>
+</template>
+
+<template data-per="R9 S62">
+  <div class="avv"><span>Nuova versione pronta</span><button>Aggiorna</button></div>
+</template>
+
+<template data-per="R10 S51">
+  <div class="str">Non riesco a salvare. Esporta un backup dalle Impostazioni prima di chiudere.</div>
+</template>
+
+<template data-per="B15 S42">
+  <div class="fila"><button class="bt p">Salva</button><span class="meta">pieno del colore d'accento: predefinito</span></div>
+  <div class="fila" style="margin-top:8px"><button class="bt k">Salva</button><span class="meta">scuro, con l'accento solo come segno</span></div>
+</template>
+
+<template data-per="S30">
+  <div class="fila riga"><span>Pranzo di lavoro</span><button class="bt s" data-az="elimina">Elimina</button></div>
+  <div class="avv" hidden><span>Eliminato</span><button data-az="annulla">Annulla</button></div>
+</template>
+
+<template data-per="S31">
+  <button class="bt s" data-az="ancora">Elimina</button>
+</template>
+
+<template data-per="S20 B9">
+  <details class="chs"><summary>Fondi <span>4 attivi - 620,00</span></summary><div>Il riassunto resta leggibile anche a sezione chiusa.</div></details>
+</template>
+
+<template data-per="S17 B10">
+  <div class="risp"><i></i>Ombrello dalle 15.</div><p class="meta" style="margin:4px 0 0">Sotto la frase, i numeri che la spiegano.</p>
+</template>
+
+<template data-per="S37">
+  <div class="seg"><button data-az="seg" aria-pressed="true">Automatico</button><button data-az="seg" aria-pressed="false">Chiaro</button><button data-az="seg" aria-pressed="false">Scuro</button></div>
+</template>
+
+<template data-per="S50 B23">
+  <span class="pt"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></span></span>
+  <p class="meta" style="margin:0">Un puntino sull'ingranaggio ricorda il backup, senza avvisi.</p>
+</template>
+
+<template data-per="S26">
+  <div class="vuo">Ancora nessun Fondo.<br><button class="bt p">Crea il primo</button></div>
+</template>
+
+<template data-per="S21 B8">
+  <div class="fg"><div class="sotto">Elenco sotto, sempre visibile.<br><button class="bt s" data-az="foglio" style="margin-top:8px">Apri o chiudi il foglio</button></div><div class="fo"><b>Dettaglio</b><br>Il foglio sale dal basso e lascia vedere da dove si viene.</div></div>
+</template>
+
+<template data-per="S41">
+  <div class="ot"><div style="color:#80541A">#80541A <span>6,19</span></div><div style="color:#876427">#876427 <span>5,12</span></div><div style="color:#B8863F">#B8863F <span>3,01</span></div><div style="color:#C99A4E">#C99A4E <span>2,46</span></div></div>
+  <p class="meta" style="margin:6px 0 0">Rapporto di contrasto su carta chiara. Per scrivere servono almeno 4,50.</p>
+</template>
+
+<template data-per="B17">
+  <div class="car"><div style="font:600 26px var(--nome)">nomeapp <small style="font:400 12px var(--ui)">Poppins 600, il nome</small></div><div style="font:400 17px var(--ui)">Poche cose, dette con chiarezza. <small>Space Grotesk, l'interfaccia</small></div><div style="font:400 17px var(--mono)">1.234,50 <small style="font-family:var(--ui)">Space Mono, le cifre</small></div></div>
+</template>
