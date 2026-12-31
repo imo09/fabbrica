@@ -45,7 +45,7 @@
   "app": "zeno",
   "file": "zeno.svg",
   "fondo": "#F3F5F4",
-  "fonte": "zeno/img/favicon.svg"
+  "fonte": "zeno/img/marchio.svg"
  },
  {
   "app": "sestante",
@@ -93,7 +93,7 @@
   "app": "iris",
   "file": "iris.svg",
   "fondo": "#F3F5F4",
-  "fonte": "iris/js/app.js riga 7"
+  "fonte": "iris/img/marchio.svg"
  },
  {
   "app": "board",
